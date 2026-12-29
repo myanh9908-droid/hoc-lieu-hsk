@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luyện thi HSK4 Bài 5</title>
+<meta name="claude:search" content="Trang làm đề luyện thi HSK4 (3.0) Bài 5, có mật khẩu. Người học nghe, đọc, viết 35 câu có đồng hồ, nộp bài là xem điểm ngay, biết sai ở đâu và cách khắc phục từng câu. Giao diện đỏ ớt trên nền trắng.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif+SC:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1110);--ink:light-dark(#251413,#f6e9e6);--mut:light-dark(#6d5754,#c3aaa5);--line:light-dark(#e6d8d5,#4a3330);--red:light-dark(#b3201b,#b3201b);--link:light-dark(#b3201b,#ff9d8f);--soft:light-dark(#fbeeea,#33201d);--ok:light-dark(#1f6b3a,#86d6a0);--okbg:light-dark(#e6f3ea,#1d3325);--bad:light-dark(#a3180f,#ffa79b);--badbg:light-dark(#fde7e3,#4a1f1a);--gold:#f6b73c;--han:"Noto Serif SC","Songti SC",SimSun,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:24px 16px 72px}
+h1{font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.1;margin:0 0 12px;text-wrap:balance}h2{font-size:1.3rem;line-height:1.3;margin:36px 0 12px;text-wrap:balance}
+.h{font-family:var(--han);font-size:1.12rem;line-height:1.85;white-space:pre-line}.mut{color:var(--mut)}.bad{color:var(--bad)}.ok{color:var(--ok)}
+button{font:inherit;font-weight:600;min-height:46px;padding:8px 18px;border-radius:8px;border:2px solid var(--red);background:var(--red);color:#fff;cursor:pointer}
+button.alt{background:transparent;color:var(--link);border-color:var(--link)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+label.f{display:block;font-weight:600;margin:0 0 14px}
+input[type=text],input[type=password],textarea{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:11px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}.sp{justify-content:space-between}
+/* khóa */
+.lock{background:#b3201b;color:#fff}.lock>div{max-width:760px;margin:0 auto;padding:36px 16px 0}.lock svg{display:block;width:100%;height:auto;max-height:38vh}
+/* thanh trên khi làm bài */
+#bar{position:sticky;top:0;z-index:3;background:#b3201b;color:#fff}#bar>div{max-width:760px;margin:0 auto;padding:8px 16px}#bar b{font-variant-numeric:tabular-nums}
+#bar button{background:#fff;color:#b3201b;border-color:#fff;min-height:44px}
+.prog{height:4px;background:#ffffff40}.prog i{display:block;height:100%;background:var(--gold);width:0}
+.q{border-top:1px solid var(--line);padding:16px 0}.src{background:var(--soft);border-radius:8px;padding:12px 16px;margin:12px 0}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.ops.k{grid-template-columns:repeat(6,1fr)}.ops.k3{grid-template-columns:repeat(3,1fr)}
+.op{display:flex;gap:10px;align-items:center;min-height:46px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-family:var(--han);font-size:1.08rem}
+.op input{accent-color:var(--red);width:18px;height:18px;flex:none;margin:0}.op:has(:checked){border-color:var(--link);background:var(--soft)}
+.op.R{background:var(--okbg);border-color:var(--ok)}.op.W{background:var(--badbg);border-color:var(--bad)}.op small{font-family:"Be Vietnam Pro",sans-serif;margin-left:auto;font-weight:600;white-space:nowrap}
+.bank{display:flex;flex-wrap:wrap;gap:4px 22px}.bank.l{display:block}
+.pic{width:100%;max-width:420px;border-radius:8px;display:block;margin:8px 0}
+/* kết quả */
+.score{background:#b3201b;color:#fff}.score>div{max-width:760px;margin:0 auto;padding:28px 16px}.big{font-size:clamp(3.4rem,16vw,5.4rem);font-weight:700;line-height:1}.two{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.two b{font-size:1.7rem;display:block;line-height:1.2}
+.bars div{display:grid;grid-template-columns:minmax(0,1fr) 72px;gap:2px 12px;margin:0 0 14px}.bars .t{grid-column:1/3;height:10px;border-radius:5px;background:var(--line);overflow:hidden}.bars .t i{display:block;height:100%;background:var(--link)}.bars span:nth-child(2){text-align:right;font-weight:600}
+.fb{border:1px solid var(--line);border-radius:10px;padding:16px;margin:0 0 16px}.fb h3{margin:0 0 4px;font-size:1.05rem}.fb dl{margin:12px 0 0}.fb dt{font-weight:700;margin-top:10px}.fb dd{margin:2px 0 0}
+mark{background:light-dark(#ffe39a,#7a5410);color:inherit;border-radius:3px;padding:0 2px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:2px 10px;margin:4px 6px 0 0}
+ol,ul{padding-left:22px}li{margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.grid a{display:grid;place-items:center;min-height:44px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--okbg);color:var(--ok)}.grid a.x{background:var(--badbg);color:var(--bad)}
+[hidden]{display:none!important}
+@media(max-width:560px){.ops{grid-template-columns:1fr}.ops.k{grid-template-columns:repeat(3,1fr)}.ops.k3{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="head"><section class="lock"><div>
+<h1>Đề luyện thi HSK4 Bài 5</h1>
+<p class="h" style="margin:0">“不怕辣”和“怕不辣”</p>
+<svg viewBox="0 0 720 210" role="img" aria-label="Nồi lẩu cay với ớt đỏ và hơi nước">
+<g fill="none" stroke="#ffffff66" stroke-width="7" stroke-linecap="round"><path d="M270 82q-20-20 0-40t0-36M360 74q-20-20 0-40t0-34M450 82q-20-20 0-40t0-36"/></g>
+<path d="M120 132h480q-6 78-62 78H182q-56 0-62-78z" fill="#2b1312"/><path d="M122 140H78q-20 0-20 16t20 16h52M598 140h44q20 0 20 16t-20 16h-52" fill="none" stroke="#2b1312" stroke-width="14"/>
+<ellipse cx="360" cy="132" rx="240" ry="42" fill="#2b1312"/><ellipse cx="360" cy="130" rx="222" ry="34" fill="#f6b73c"/><ellipse cx="360" cy="133" rx="208" ry="28" fill="#e2571e"/>
+<g fill="#8f0f0c"><path d="M200 128q34-26 82-6-30 22-82 6z"/><path d="M330 146q46-22 86 2-44 18-86-2z"/><path d="M438 118q40-20 76 6-42 14-76-6z"/><path d="M318 112q24-14 58-2-26 14-58 2z"/></g>
+<g stroke="#3f8f3c" stroke-width="7" stroke-linecap="round"><path d="M282 122l14-8M416 148l14 6M514 124l14-6M318 112l-12-6"/></g>
+<g fill="#fff3d6"><circle cx="262" cy="148" r="5"/><circle cx="300" cy="136" r="4"/><circle cx="420" cy="130" r="5"/><circle cx="466" cy="142" r="4"/><circle cx="384" cy="120" r="4"/></g></svg>
+</div></section></div>
+<div id="bar" hidden></div>
+<main id="app"><form id="lock">
+<label class="f">Tên của bạn<input id="ten" type="text" autocomplete="name" maxlength="40" required></label>
+<label class="f">Mật khẩu<input id="mk" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required></label>
+<button id="vao">Vào làm bài</button><p id="loi" class="bad" role="alert"></p>
+<p class="mut">Mật khẩu do cô Mỹ Anh gửi. Trang chỉ mở được đề khi mật khẩu đúng.</p></form></main>
+<noscript>Trang này cần bật JavaScript.</noscript>
+<script src="cham-viet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
