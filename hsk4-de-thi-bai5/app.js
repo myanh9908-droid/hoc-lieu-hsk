@@ -144,7 +144,7 @@ function sectionView(s, upd) {
 		g.questions.map((q) => input(q, g, upd))]));
 }
 function choices(q, g, pick, seen) {
-	const o = q.options ?? Object.fromEntries(Object.keys(g.bank).map((k) => [k, ""]));
+	const o = q.options ?? Object.fromEntries(Object.entries(g.bank).map(([k, v]) => [k, v]));
 	const cls = q.options ? "ops" : Object.keys(o).length === 3 ? "ops k3" : "ops k";
 	return h("div", { className: cls, role: "radiogroup", "aria-label": `Câu ${q.no}` }, Object.entries(o).map(([k, v]) => h("label", { className: `op${seen ? (k === q.answer ? " R" : k === seen.mine ? " W" : "") : ""}` },
 		h("input", { type: "radio", name: `q${q.no}`, checked: (seen ? seen.mine : st.a[q.no]) === k, disabled: !!seen, onchange: () => pick(k) }), `${k}  ${v}`, seen && q.options && k === q.answer && h("small", { className: "ok" }, "Đúng"), seen && q.options && k === seen.mine && k !== q.answer && h("small", { className: "bad" }, "Bạn chọn"))));
